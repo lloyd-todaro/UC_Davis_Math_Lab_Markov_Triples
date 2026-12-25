@@ -8,7 +8,7 @@ Code, paper and poster from an undergraduate research project at the UC Davis De
 
 For a prime p, the Markoff graph mod p has as its vertices the nonzero solutions of
 
-    $$x^2 + y^2 + z^2 = xyz$$   over $/mathbb{F}_p$
+$$x^2 + y^2 + z^2 = xyz$$   over $/mathbb{F}_p$
 
 with edges given by Vieta involutions. This project asks for which primes the graph is connected.
 
